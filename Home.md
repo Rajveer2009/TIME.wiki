@@ -10,7 +10,7 @@ npm i timeget
 
 `
 const timeget = require("timeget")
-`
+
 timeget.gettime()
 `
 
@@ -18,6 +18,6 @@ timeget.gettime()
 
 `
 const timeget = require("timeget")
-`
+
 console.log(timeget.time)
 `
