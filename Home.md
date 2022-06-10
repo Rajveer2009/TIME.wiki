@@ -1,10 +1,10 @@
 # Welcome to the TIMEGET wiki!
 
-## **How To Install TIMEGET** 
+## **How To Install [https://www.npmjs.com/package/timeget](TIMEGET)** 
 
 
 `
-npm i [https://www.npmjs.com/package/timeget](timeget)
+npm i timeget
 `
 
 ## **How to use TIMEGET as an function for printing it in the console**
