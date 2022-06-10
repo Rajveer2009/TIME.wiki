@@ -8,11 +8,11 @@ npm i timeget
 
 ## **How to use TIMEGET as an function for printing it in the console**
 
-`const timeget = require("timeget")`
-`timeget.gettime()`
+`const timeget = require("timeget")
+timeget.gettime()`
 
 
 ## **How to use TIMEGET as an variable**
 
-`const timeget = require("timeget")`
-`console.log(timeget.time)`
+`const timeget = require("timeget")
+console.log(timeget.time)`
