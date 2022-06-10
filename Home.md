@@ -2,8 +2,9 @@
 
 ## **How To Install TIMEGET** 
 
+
 `
-npm i timeget
+npm i [https://www.npmjs.com/package/timeget](timeget)
 `
 
 ## **How to use TIMEGET as an function for printing it in the console**
