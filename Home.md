@@ -1,6 +1,7 @@
 # Welcome to the TIMEGET wiki!
 
-## **How To Install [https://www.npmjs.com/package/timeget](TIMEGET)** 
+## **How To Install**
+[https://www.npmjs.com/package/timeget](TIMEGET)
 
 
 `
